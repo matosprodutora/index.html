@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matos Produtora - Formaturas Infantis</title>
+  <style>
+    :root {
+      --cor-primaria: #e74c3c;
+      --cor-secundaria: #2c3e50;
+      --cor-fundo: #f9f9f9;
+      --cor-texto: #333;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: var(--cor-fundo);
+      color: var(--cor-texto);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--cor-secundaria);
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    header img {
+      max-width: 180px;
+      margin-bottom: 10px;
+    }
+
+    nav {
+      background: var(--cor-primaria);
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      padding: 15px 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background: #c0392b;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: var(--cor-primaria);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .video iframe {
+      width: 100%;
+      max-width: 560px;
+      height: 315px;
+      margin: 20px auto;
+      display: block;
+    }
+
+    form {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    button {
+      background: var(--cor-primaria);
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      margin-top: 20px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #c0392b;
+    }
+
+    footer {
+      background: var(--cor-secundaria);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      nav a { flex: 1 1 100%; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="imagens/logomarca.png" alt="Logomarca Matos Produtora">
+  <h1>Matos Produtora</h1>
+  <p>Memórias que duram para sempre — Fotografia de Formaturas Infantis</p>
+</header>
+
+<nav>
+  <a href="#galeria">Galeria</a>
+  <a href="#videos">Vídeos</a>
+  <a href="#formulario">Agendamento</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<section id="galeria">
+  <h2>📸 Galeria de Imagens</h2>
+  <div class="gallery">
+    <img src="imagens/formatura1.jpg" alt="Formatura 1">
+    <img src="imagens/formatura2.jpg" alt="Formatura 2">
+    <img src="imagens/formatura3.jpg" alt="Formatura 3">
+    <!-- Adicione mais imagens na pasta /imagens -->
+  </div>
+</section>
+
+<section id="videos">
+  <h2>🎥 Vídeos de Formatura</h2>
+  <div class="video">
+    <iframe src="https://www.youtube.com/embed/SEU_VIDEO_AQUI" frameborder="0" allowfullscreen></iframe>
+    <iframe src="https://www.youtube.com/embed/OUTRO_VIDEO_AQUI" frameborder="0" allowfullscreen></iframe>
+  </div>
+</section>
+
+<section id="formulario">
+  <h2>📅 Solicite Orçamento ou Agende Agora</h2>
+  <form action="mailto:valtemirmatosfotografias@gmail.com" method="post" enctype="text/plain">
+    <label for="nome">Nome:</label>
+    <input type="text" id="nome" name="nome" required>
+
+    <label for="email">E-mail:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="telefone">Telefone / WhatsApp:</label>
+    <input type="text" id="telefone" name="telefone" required>
+
+    <label for="mensagem">Mensagem (turma, data desejada, número de crianças, etc):</label>
+    <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+    <button type="submit">Enviar Solicitação</button>
+  </form>
+</section>
+
+<section id="contato">
+  <h2>📞 Contato</h2>
+  <p>WhatsApp: <a href="https://wa.me/5528999493346" target="_blank">(28) 99949-3346</a></p>
+  <p>E-mail: <a href="mailto:valtemirmatosfotografias@gmail.com">valtemirmatosfotografias@gmail.com</a></p>
+</section>
+
+<footer>
+  <p>&copy; 2025 Matos Produtora — Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
